@@ -78,16 +78,18 @@
       if(ALLOWED.includes(val)){
         document.getElementById("lock").style.display = "none";
         document.getElementById("vault").style.display = "block";
-      } else {
-        document.getElementById("err").textContent = "مش ده الباسورد يا شهودة، جرّبي تاني 😉";
-      }
-    }
+        const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
 if (bgMusic) {
   bgMusic.volume = 0.5;
   bgMusic.play().then(() => {
     if (musicBtn) musicBtn.textContent = "⏸️ إيقاف الموسيقى";
   }).catch(() => {});
 }
+      } else {
+        document.getElementById("err").textContent = "مش ده الباسورد يا شهودة، جرّبي تاني 😉";
+      }
+    }
     function closeImg(){
       document.getElementById("lightbox").classList.remove("open");
     }
