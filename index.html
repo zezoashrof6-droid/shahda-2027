@@ -90,6 +90,18 @@
     function closeImg(){
       document.getElementById("lightbox").classList.remove("open");
     }
+    function toggleMusic() {
+  const bgMusic = document.getElementById("bgMusic");
+  const musicBtn = document.getElementById("musicBtn");
+  if (!bgMusic) return;
+  if (bgMusic.paused) {
+    bgMusic.play().catch(() => {});
+    if (musicBtn) musicBtn.textContent = "⏸️ إيقاف الموسيقى";
+  } else {
+    bgMusic.pause();
+    if (musicBtn) musicBtn.textContent = "🎵 تشغيل الموسيقى";
+  }
+}
   </script>
 </body>
 </html>
