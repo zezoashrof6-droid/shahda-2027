@@ -87,6 +87,14 @@
       document.getElementById("lightboxImg").src = src;
       document.getElementById("lightbox").classList.add("open");
     }
+    const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+if (bgMusic) {
+  bgMusic.volume = 0.5;
+  bgMusic.play().then(() => {
+    if (musicBtn) musicBtn.textContent = "⏸️ إيقاف الموسيقى";
+  }).catch(() => {});
+}
     function closeImg(){
       document.getElementById("lightbox").classList.remove("open");
     }
