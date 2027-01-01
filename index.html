@@ -82,13 +82,6 @@
         document.getElementById("err").textContent = "مش ده الباسورد يا شهودة، جرّبي تاني 😉";
       }
     }
-    document.getElementById("pass").addEventListener("keydown", e => { if(e.key === "Enter") unlock(); });
-    function openImg(src){
-      document.getElementById("lightboxImg").src = src;
-      document.getElementById("lightbox").classList.add("open");
-    }
-    const bgMusic = document.getElementById("bgMusic");
-const musicBtn = document.getElementById("musicBtn");
 if (bgMusic) {
   bgMusic.volume = 0.5;
   bgMusic.play().then(() => {
